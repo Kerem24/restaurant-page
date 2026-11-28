@@ -1,0 +1,50 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #1c1917;
+    margin: 0;
+    padding: 0;
+}
+
+#header {
+    display: flex;
+    justify-content: center;
+    padding: 24px 16px;
+    width: 100%;
+    border-radius: 12px;
+}
+
+.tabs {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #efece6;
+    padding: 6px;
+    border-radius: 999px;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+.tabs button {
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    color: #57534e;
+    background-color: transparent;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    letter-spacing: -0.01em;
+}
+
+.tabs button:hover {
+    color: #1c1917;
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+.tabs button:active {
+    transform: scale(0.96);
+}
